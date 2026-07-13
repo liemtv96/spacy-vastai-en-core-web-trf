@@ -9,6 +9,7 @@ ENV PYTHONUNBUFFERED=1 \
 RUN python -m venv /venv/main && \
     pip install --upgrade pip setuptools wheel && \
     pip install \
+      "click>=8.1,<9" \
       "spacy==3.8.14" \
       "spacy-curated-transformers==0.2.2" \
       "https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl" && \
